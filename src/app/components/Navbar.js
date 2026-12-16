@@ -110,8 +110,8 @@ export function NavBar() {
       <NavigationMenu className="fixed backdrop-blur justify-between p-10 max-w-screen w-screen">
         <NavigationMenuList className="place-items-start">
           <NavigationMenuItem>
-            <Link href="/" legacyBehavior passHref>
-              <NavigationMenuLink>
+            <NavigationMenuLink asChild>
+              <Link href="/">
                 <motion.h1
                   className="text-3xl font-bold"
                   initial={{ opacity: 0, x: -100 }}
@@ -127,14 +127,14 @@ export function NavBar() {
                 >
                   prkbuilds
                 </motion.h1>
-              </NavigationMenuLink>
-            </Link>
+              </Link>
+            </NavigationMenuLink>
           </NavigationMenuItem>
         </NavigationMenuList>
         <NavigationMenuList className="gap-3">
           <NavigationMenuItem>
-            <Link href="https://twitter.com/prkbuilds" legacyBehavior passHref>
-              <NavigationMenuLink>
+            <NavigationMenuLink asChild>
+              <Link href="https://twitter.com/prkbuilds">
                 <motion.div
                   initial={{ opacity: 0, x: 100 }}
                   animate={{ opacity: 1, x: 0 }}
@@ -149,12 +149,12 @@ export function NavBar() {
                 >
                   <FiTwitter size={24} className="text-[#e2b714]" />
                 </motion.div>
-              </NavigationMenuLink>
-            </Link>
+              </Link>
+            </NavigationMenuLink>
           </NavigationMenuItem>
           <NavigationMenuItem>
-            <Link href="https://github.com/prkbuilds" legacyBehavior passHref>
-              <NavigationMenuLink>
+            <NavigationMenuLink asChild>
+              <Link href="https://github.com/prkbuilds">
                 <motion.div
                   initial={{ opacity: 0, x: 100 }}
                   animate={{ opacity: 1, x: 0 }}
@@ -169,16 +169,12 @@ export function NavBar() {
                 >
                   <FiGithub size={24} className="text-[#e2b714]" />
                 </motion.div>
-              </NavigationMenuLink>
-            </Link>
+              </Link>
+            </NavigationMenuLink>
           </NavigationMenuItem>
           <NavigationMenuItem>
-            <Link
-              href="https://www.linkedin.com/in/pratikfandade"
-              legacyBehavior
-              passHref
-            >
-              <NavigationMenuLink>
+            <NavigationMenuLink asChild>
+              <Link href="https://www.linkedin.com/in/pratikfandade">
                 <motion.div
                   initial={{ opacity: 0, x: 100 }}
                   animate={{ opacity: 1, x: 0 }}
@@ -193,8 +189,8 @@ export function NavBar() {
                 >
                   <FiLinkedin size={24} className="text-[#e2b714]" />
                 </motion.div>
-              </NavigationMenuLink>
-            </Link>
+              </Link>
+            </NavigationMenuLink>
           </NavigationMenuItem>
         </NavigationMenuList>
       </NavigationMenu>
