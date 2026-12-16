@@ -21,6 +21,7 @@ import {
   FiHome,
   FiPackage,
   FiBriefcase,
+  FiBookOpen,
   FiList,
   FiFileText,
   FiLinkedin,
@@ -32,27 +33,32 @@ export function NavBar() {
   const navbarItems = [
     {
       href: '#hero',
-      icon: <FiHome size={24} color="black" />,
+      icon: <FiHome size={24} className="text-[#e2b714]" />,
       tooltip: 'Home',
     },
     {
       href: '#projects',
-      icon: <FiPackage size={24} color="black" />,
+      icon: <FiPackage size={24} className="text-[#e2b714]" />,
       tooltip: 'Projects',
     },
     {
       href: '#experience',
-      icon: <FiBriefcase size={24} color="black" />,
+      icon: <FiBriefcase size={24} className="text-[#e2b714]" />,
       tooltip: 'Experience',
     },
     {
+      href: '#education',
+      icon: <FiBookOpen size={24} className="text-[#e2b714]" />,
+      tooltip: 'Education',
+    },
+    {
       href: '#about-me',
-      icon: <FiList size={24} color="black" />,
+      icon: <FiList size={24} className="text-[#e2b714]" />,
       tooltip: 'About Me',
     },
     {
       href: 'https://drive.google.com/file/d/1Qhj2YHR-TKe4W0dq6t2qJOqCodOz3VZY/view',
-      icon: <FiFileText size={24} color="black" />,
+      icon: <FiFileText size={24} className="text-[#e2b714]" />,
       tooltip: 'Resume',
       external: true, // Optional flag for external links
     },
@@ -83,17 +89,15 @@ export function NavBar() {
                     duration: 2,
                   }}
                 >
-                  <Link
+                  <a
                     href={item.href}
                     target={item.external ? '_blank' : undefined}
                     rel={item.external ? 'noopener noreferrer' : undefined}
-                    legacyBehavior
-                    passHref
                   >
-                    <Badge className="bg-transparent hover:bg-transparent backdrop-blur-2xl drop-shadow-2xl backdrop-brightness-110 rounded-full p-2">
+                    <Badge className="bg-black/30 hover:bg-black/30 backdrop-blur-2xl drop-shadow-2xl rounded-full p-2 border-[#e2b714]/40">
                       {item.icon}
                     </Badge>
-                  </Link>
+                  </a>
                 </motion.div>
               </TooltipTrigger>
               <TooltipContent className="bg-transparent text-black">
@@ -143,7 +147,7 @@ export function NavBar() {
                     duration: 2,
                   }}
                 >
-                  <FiTwitter size={24} />
+                  <FiTwitter size={24} className="text-[#e2b714]" />
                 </motion.div>
               </NavigationMenuLink>
             </Link>
@@ -163,7 +167,7 @@ export function NavBar() {
                     duration: 2,
                   }}
                 >
-                  <FiGithub size={24} />
+                  <FiGithub size={24} className="text-[#e2b714]" />
                 </motion.div>
               </NavigationMenuLink>
             </Link>
@@ -187,7 +191,7 @@ export function NavBar() {
                     duration: 2,
                   }}
                 >
-                  <FiLinkedin size={24} />
+                  <FiLinkedin size={24} className="text-[#e2b714]" />
                 </motion.div>
               </NavigationMenuLink>
             </Link>

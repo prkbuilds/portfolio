@@ -1,4 +1,6 @@
-import { useRef } from 'react';
+'use client';
+
+import { Fragment, useRef } from 'react';
 import {
   motion,
   useScroll,
@@ -64,7 +66,7 @@ function ParallaxText({ baseVelocity = 100 }) {
         style={{ x }}
       >
         {[...Array(2)].map((_, index) => (
-          <>
+          <Fragment key={index}>
             <Image
               key={`astro-${index}`}
               src={astro}
@@ -161,7 +163,7 @@ function ParallaxText({ baseVelocity = 100 }) {
               className="w-20 h-20"
               alt="Vue"
             />
-          </>
+          </Fragment>
         ))}
       </motion.div>
     </div>
@@ -170,7 +172,7 @@ function ParallaxText({ baseVelocity = 100 }) {
 
 export function ParallaxTech() {
   return (
-    <section className="hidden">
+    <section className="py-10">
       <ParallaxText key="a" baseVelocity={-5} />
       <ParallaxText key="b" baseVelocity={10} />
     </section>

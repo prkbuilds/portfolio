@@ -1,18 +1,17 @@
 :root {
   /* Background */
-  /* Background */
-  --color-bg1: #ffffff;
-  --color-bg2: #fdfbd4; /* Or use a soft gradient */
+  --color-bg1: #1f1f1f;
+  --color-bg2: #141414; /* Or use a soft gradient */
 
-  /* Bubbles */
-  --color1: 144, 224, 239; /* Light Blue */
-  --color2: 202, 240, 248; /* Pale Blue */
-  --color3: 0, 119, 182; /* Medium Blue */
-  --color4: 15, 75, 130; /* Slightly lighter dark blue bubble */
-  --color5: 180, 220, 250; /* Soft variation */
-  --color-interactive: 100, 200, 255; /* Bright interactive bubble */
+  /* Bubbles - muted, dark-theme-friendly tones */
+  --color1: 45, 85, 120; /* Muted steel blue */
+  --color2: 25, 50, 75; /* Deep navy */
+  --color3: 12, 28, 48; /* Near-black blue */
+  --color4: 100, 78, 22; /* Muted bronze/gold, echoes accent */
+  --color5: 35, 60, 95; /* Slate blue */
+  --color-interactive: 150, 115, 25; /* Warm gold glow, matches accent */
   --circle-size: 80%;
-  --blending: hard-light;
+  --blending: soft-light;
 }
 
 @keyframes moveInCircle {
@@ -89,7 +88,7 @@
     transform-origin: center center;
     animation: moveVertical 30s ease infinite;
 
-    opacity: 1;
+    opacity: 0.6;
   }
 
   .g2 {
@@ -110,7 +109,7 @@
     transform-origin: calc(50% - 400px);
     animation: moveInCircle 20s reverse infinite;
 
-    opacity: 1;
+    opacity: 0.6;
   }
 
   .g3 {
@@ -131,7 +130,7 @@
     transform-origin: calc(50% + 400px);
     animation: moveInCircle 40s linear infinite;
 
-    opacity: 1;
+    opacity: 0.6;
   }
 
   .g4 {
@@ -173,7 +172,7 @@
     transform-origin: calc(50% - 800px) calc(50% + 200px);
     animation: moveInCircle 20s ease infinite;
 
-    opacity: 1;
+    opacity: 0.6;
   }
 
   .interactive {
@@ -191,7 +190,7 @@
     top: -50%;
     left: -50%;
 
-    opacity: 0.7;
+    opacity: 0.5;
 
     transform: transform 0.05s linear;
     will-change: transform;

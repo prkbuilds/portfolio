@@ -6,17 +6,17 @@ import { FiArrowUpRight } from 'react-icons/fi';
 export function Hero() {
   return (
     <div
-      className="md:snap-section container mx-auto min-h-screen p-8 pb-20 gap-20 sm:p-20 font-[family-name:var(--font-geist-sans)] 
+      className="md:snap-section container mx-auto min-h-screen p-8 pb-20 gap-20 sm:p-20
   flex flex-col items-center justify-center text-center"
     >
       <div className="place-content-center md:w-3/4 text-center flex flex-col items-center justify-center pt-20 md:pt-0 mt-20 md:mt-0">
         <motion.p
-          className="leading-7 text-base font-mono mb-3"
+          className="leading-7 text-base font-mono mb-3 text-[#e2b714]"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ ease: 'linear', duration: 2 }}
         >
-          Software Developer_
+          Software Engineer_
         </motion.p>
         <motion.h1
           className="text-7xl md:text-9xl font-bold"
@@ -40,13 +40,13 @@ export function Hero() {
           animate={{ opacity: 1 }}
           transition={{ ease: 'linear', duration: 2 }}
         >
-          I am a proficient <b className="font-mono">Software Developer</b> and{' '}
-          <b className="font-mono">Open Source Contributor</b> with expertise in
-          designing and building cloud-integrated software applications that
-          address real-world challenges effectively.
+          I am a <b className="font-mono">Software Engineer</b> at{' '}
+          <b className="font-mono">Meta</b> building AI developer tooling, with
+          experience across distributed systems, cloud infrastructure, and
+          production reliability at Redprint and Colgate-Palmolive.
         </motion.p>
         <motion.a
-          className="inline-flex items-center border border-black text-lg backdrop-blur-3xl drop-shadow-2xl rounded m-2 py-3 px-6"
+          className="inline-flex items-center border border-[#e2b714] text-[#e2b714] text-lg backdrop-blur-3xl drop-shadow-2xl rounded m-2 py-3 px-6"
           initial={{ opacity: 0, x: -100 }}
           animate={{ opacity: 1, x: 0 }}
           whileHover={{ scale: 1.2 }}

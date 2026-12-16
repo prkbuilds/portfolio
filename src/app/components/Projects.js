@@ -36,10 +36,10 @@ export function Projects() {
   return (
     <div
       id="projects"
-      className="snap-section container mx-auto min-h-screen place-content-center p-8 pb-20 gap-20 sm:p-20 font-[family-name:var(--font-geist-sans)] 
+      className="snap-section container mx-auto min-h-screen place-content-center p-8 pb-20 gap-20 sm:p-20
       bg-repeat bg-contain bg-fixed"
     >
-      <div className="place-content-center pt-20">
+      <div className="place-content-center pt-36">
         <motion.h1
           className="text-5xl font-bold mb-9"
           initial={{ opacity: 0 }}
@@ -51,7 +51,7 @@ export function Projects() {
         <div className="project-list grid grid-cols-1 md:grid-cols-3 gap-4">
           {repos.map((repo) => (
             <Card
-              className="bg-transparent border-0 backdrop-blur-2xl drop-shadow-2xl backdrop-brightness-110 flex flex-col"
+              className="bg-black/30 border-0 backdrop-blur-2xl drop-shadow-2xl flex flex-col"
               key={repo.id}
             >
               <CardHeader>
@@ -61,7 +61,7 @@ export function Projects() {
                     topic === 'portfolio' ? null : (
                       <Badge
                         key={topic}
-                        className="border-black"
+                        className="border-[#e2b714] text-[#e2b714]"
                         variant="outline"
                       >
                         {topic}
@@ -69,14 +69,14 @@ export function Projects() {
                     )
                   )}
                 </div>
-                <CardDescription className="text-base text-gray-700">
+                <CardDescription className="text-base text-zinc-300">
                   {repo.description}
                 </CardDescription>
               </CardHeader>
               <div className="flex-grow"></div>
               <CardFooter className="mt-auto">
                 <motion.a
-                  className="inline-flex items-center border border-black rounded py-2 px-3"
+                  className="inline-flex items-center border border-[#e2b714] text-[#e2b714] rounded py-2 px-3"
                   initial={{ opacity: 0, x: -100 }}
                   animate={{ opacity: 1, x: 0 }}
                   whileHover={{ scale: 1.1 }}
